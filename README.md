@@ -2,7 +2,7 @@
 
 Software developer interested in graphics, 3D and Rust.
 
-**[bwasty.github.io](https://bwasty.github.io)** · [LinkedIn](https://linkedin.com/in/bwasty) · [Twitter](https://twitter.com/BennyWasty)
+**[bwasty.github.io](https://bwasty.github.io)** · [LinkedIn](https://linkedin.com/in/bwasty) · [X](https://x.com/benjamin_wasty)
 
 ---
 
